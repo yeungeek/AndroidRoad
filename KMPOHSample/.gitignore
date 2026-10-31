@@ -1,16 +1,53 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+# ==========================================
+# General & OS
+# ==========================================
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.DS_Store
+Thumbs.db
+*.log
+
+# ==========================================
+# Android & Gradle
+# ==========================================
+.gradle/
+build/
+**/build/
 local.properties
-.kotlin
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# IDE Files (Android Studio / IntelliJ IDEA)
+.idea/
+*.iml
+
+# ==========================================
+# iOS & Xcode
+# ==========================================
+*.xcuserdata
+xcuserdata/
+DerivedData/
+
+# ==========================================
+# OpenHarmony / DevEco Studio
+# ==========================================
+.hvigor/
+oh_modules/
+node_modules/
+.preview/
+.appanalyzer/
+
+# KMP Native Binaries & Synced Resources (Harmony)
+harmonyApp/entry/libs/arm64-v8a/
+harmonyApp/entry/libs/x86_64/
+harmonyApp/entry/src/main/cpp/include/arm64-v8a/
+harmonyApp/entry/src/main/cpp/include/x86_64/
+harmonyApp/entry/src/main/resources/rawfile/composeResources/
+
+# ==========================================
+# AI Assistant & Local Analysis Artifacts
+# ==========================================
+.claude/
+.archify/
+
